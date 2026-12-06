@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+audio_wav/
+sample_package/
+*.jsonl
+*.wav
+*.m4a
+*.mp4
+.env
